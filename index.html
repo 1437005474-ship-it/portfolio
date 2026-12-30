@@ -8,7 +8,10 @@ small,.tag,.bar,.num,.time,.foot{font:12px 'Courier New',monospace;letter-spacin
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pic img{transition:none}}
 </style>
 <div id="reader"></div><nav id="float" inert><a href="#top"><img src="zhr.svg" alt="ZHR 首页"></a><a href="#top">首页</a><a href="#showcase">作品集</a><a href="#about">关于我</a><a href="#resume">简历</a><a href="#contact">联系我 ↗</a></nav><header id="top"><div class="identity"><a href="#resume" aria-label="查看曾浩然简历"><img src="portrait.png" alt="曾浩然"></a><div><a href="#resume"><b>曾浩然</b><em>ZENG HAORAN</em></a><span class="reach"><a href="tel:13362043076">133 6204 3076</a><button data-copy="13362043076" aria-label="复制133 6204 3076"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H3V3h12v2"/></svg></button></span><span class="reach"><a href="mailto:1437005474@qq.com">1437005474@qq.com</a><button data-copy="1437005474@qq.com" aria-label="复制1437005474@qq.com"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H3V3h12v2"/></svg></button></span></div></div><nav><a href="#works">影像作品</a><a href="#about">关于我</a><a href="#resume">个人简历</a></nav></header>
-<section id="opening"><video id="bloom" muted loop playsinline autoplay poster="show17.jpg"></video><script>const tall17=matchMedia("(orientation:portrait)");function pv17(id){return (id===6?"wind17":"show17")+(tall17.matches?"p":"")}function swap17(v,id){v.poster=pv17(id)+".jpg";v.src=pv17(id)+".mp4"}swap17(document.getElementById("bloom"),8)</script>
+<section id="opening"><video id="bloom" muted loop playsinline preload="none" poster="show17.jpg"></video><script>
+const tall17=matchMedia('(orientation:portrait)')
+function swap17(v,id){v.poster=id===6?'wind17.jpg':'show17.jpg';v.preload='none';v.dataset.clip=(tall17.matches?'mini':'loop')+'18-'+id+'.mp4'}
+swap17(document.getElementById('bloom'),8)</script>
 <section><div class="kicker">SHOWREEL　 /　 01:37</div>
 <h1>个人混剪</h1>
 <div class="introChoices"><button id="screen"><i></i>播放混剪</button><a href="#showcase" class="featureLink">作品集 ↓</a></div></section>
@@ -20,9 +23,9 @@ small,.tag,.bar,.num,.time,.foot{font:12px 'Courier New',monospace;letter-spacin
 <div><b>前 <span data-count="5">5</span> %</b><small>影视制作本科 · 专业成绩</small></div>
 <div><b><span data-count="9">9</span> 部</b><small>收录影像 · 含个人混剪</small></div></div><h2>关于我<small>ABOUT</small></h2><div><p class="status">应届毕业生　·　正在求职</p><p>我是曾浩然，现居上海，2026 届上海外国语大学贤达经济人文学院影视制作专业毕业生。</p><p>我正在寻找 AIGC 影像创作和视频制作方向的工作机会。</p><div class="honors"><h3>学业与获奖经历</h3><ul><li>上海市普通高校专升本考试 <strong>专业第一</strong></li><li>上海外国语大学贤达经济人文学院校级二等奖学金（2024—2025）</li><li>香港青年设计奖三等奖（2024）</li><li>第十届上海“汇创青春”动画类三等奖</li></ul><h3>专业证书</h3><ul><li>三维动画师高级（三级）职业技能证书</li><li>NACG 数字艺术应用技术原画师认证</li><li>普通话二级乙等</li></ul></div><a class="mail" href="mailto:1437005474@qq.com">1437005474@qq.com ↗</a></div></section><section id="resume"><aside><h2>个人简历<small>RESUME</small></h2><div class="bio"><img src="portrait.png" alt="曾浩然"><div><h3>曾浩然　/　应届毕业生</h3><p>求职意向　AIGC 导演</p><p>男　·　24 岁　·　汉族　·　现居上海<br><a href="tel:13362043076">13362043076</a>　 <a href="mailto:1437005474@qq.com">1437005474@qq.com</a></p></div></div><div class="pdf"><a href="resume.pdf" target="_blank">查看 PDF ↗</a><a download="曾浩然_AIGC导演.pdf" href="resume.pdf">下载简历 ↓</a></div></aside><div class="history"><h3>教育经历</h3><article><time>2024.09 — 2026.06</time><h4>上海外国语大学贤达经济人文学院</h4><p>影视制作 · 本科（专升本）<br>专业成绩前 5%，动画与建模核心课程均在 90 分以上。上海市普通高校专升本考试专业第一，获 2024—2025 学年校级二等奖学金。</p></article><article><time>2021.09 — 2024.06</time><h4>上海电影艺术职业学院</h4><p>核心课程包括影视动画设计、后期剪辑合成、三维建模基础和 PBR 材质制作。</p></article><h3>实习经历</h3><article><time>2025.3–2025.11</time><h4>龙门伊阙工作室   ·   三维设计实习生（三维模型实习生）</h4><p>为 8 个 VR 场景道具优化模型拓扑、拆分 UV、调整材质，模型合格率 95%，通过验收。负责 12 台 VR 设备的日常校准与调试，排查 7 次适配问题，保障体验环节零故障。参与 10 余场 VR 项目展示与接待，指导访客操作设备，收集体验反馈。建立三维模型分类归档体系，文件查找效率提升 30%，项目资料可追溯率达 100%。</p></article><article><time>2023.6–2023.9</time><h4>衢州希尔顿逸林酒店   ·   平面设计实习生（美工助理）</h4><p>收集衢州 12 处地标的影像与结构资料，提炼建筑特征，独立绘制 8 版卡通地图草图。使用 PS、SAI 精修线条、色彩与阴影，定稿发布于酒店微信公众号。协助带教完成拍摄，负责素材整理、画面校对和后期基础修图。</p></article><details><summary>AI 项目经历</summary><article><time>2026.12</time><h4>《OVELUNE》  ·  真人风格彩色隐形眼镜广告</h4><p>以冰川蓝、琥珀金、翡翠绿三款镜片为主线，分别设计冷调水景、暖金光影与林间场景。用 2.6 Flash 生成人像、眼部和产品特写，通过匹配剪辑衔接虹膜与镜片纹理，片尾展示三款包装。</p></article><article><time>2026.12</time><h4>《命注》  ·  日系二维赛璐璐剧情短片</h4><p>用 ChatGPT 推敲剧本和日语对白，核对牌局逻辑，绘制站位图及角色、筹码和牌面设定。在 LibTV 中按景别整理分镜，用 HappWan 生成对局片段，控制人物视线与手部动作。用剪映交替剪接过肩镜头、眼部及底牌特写，配合对白停顿和呼吸声表现心理变化。</p></article><article><time>2026.11</time><h4>《鬼面剑踪》  ·  东方武侠写实 CG 短片</h4><p>在 LibTV 中用图像生成模型制作分镜关键帧，逐镜匹配两名角色的站位与朝向。用 MAGI 2分段生成打斗镜头，依据剑气方向和人物落点筛选动作连贯的片段。剪辑时先用雨巷远景交代双方距离，再切入面具和眼神特写，控制攻防节奏。</p></article><article><time>2026.11</time><h4>《屠龙者》  ·  欧美奇幻风格化 CG 预告片</h4><p>以巨龙的翼展、剑士的铠甲轮廓和废城剪影为视觉重点，设计袭城与对峙的关键帧。用 Seedance 2.5 生成巨龙掠城、剑士迎战等镜头，通过远景对比人与龙的体量。用剪映剪辑城市俯瞰和近身交锋的画面，逐步缩短镜头，强化决战前的紧张感。</p></article><article><time>2026.10</time><h4>《duvet》  ·  《双城之战》风格化厚涂叙事 MV</h4><p>围绕白发角色的战斗与童年回忆拆分镜头，分别用冷色废墟和暖色逆光区分两个时空。以角色设定图统一发型、五官和笔触，用 Seedance 2.5 分段生成战斗与回忆画面。在剪映里完成转场剪辑和音效添加。</p></article><article><time>2026.10</time><h4>《鹬蚌相争》 ·  皮克斯卡通风格三维成语动画</h4><p>用豆包、DeepSeek 将成语改编为短剧，设计鹬鸟和河蚌的表情、体型比例及浅滩站位。在 LibTV 中以分镜图为参考，用 Seedance 2.0 生成试探、夹喙、拉扯等动作片段。用剪映交替剪接双方反应，在渔翁出场前留出停顿，突出结尾的反转。</p></article></details><details><summary>专业技能</summary><p>剧本与分镜：豆包、DeepSeek、ChatGPT（2026 年 12 月起）</p><p>图像生成：Seedream 5.0 Pro、Seedream 5.5、Image 2.5 Pro、Image 2.6、MJ V8.2、MJ V9、Nano Banana</p><p>视频制作：LibTV、剪映、PR、AE</p><p>三维设计：Maya、Blender 建模与拓扑，ZBrush 雕刻，Substance 3DPainter 制作 PBR 材质，MarmosetToolbag（八猴）布光渲染。</p><p>平面设计：Adobe Illustrator（AI）矢量绘图与排版，Photoshop、SAI精修、抠图合成、色彩校正及RGB/CMYK 出图。</p></details><details><summary>在校经历</summary><article><time>2024.6–2024.8</time><h4>2024 年市级职工篮球赛</h4><p>代表单位参加市级职工篮球赛，在攻防转换中与队友沟通跑位、协防和补位，根据场上局势调整个人分工，增强团队协作意识和集体荣誉感。</p></article><article><time>2023.5–2023.6</time><h4>全国大学生广告艺术大赛（大广赛）</h4><p>负责参赛产品海报设计，根据目标受众的视觉偏好安排产品主体与文案的主次关系，调整构图、配色和文字层级，突出产品卖点，作品获优秀奖。</p></article><article><time>2022.11–2022.12</time><h4>2022 张江杯漫画师技能大赛</h4><p>独立完成原创漫画，从故事构思、分格草图到成稿绘制，调整画面构图与阅读顺序，通过角色表情和连续动作推进情节。作品从 200 余组作品中脱颖而出，进入复赛。</p></article></details><details><summary>荣誉证书</summary><p>上海外国语大学贤达经济人文学院校级二等奖学金（2024—2025）<br>香港青年设计奖三等奖（2024）<br>三维动画师高级（三级）职业技能证书<br>NACG 数字艺术应用技术原画师认证<br>第十届上海“汇创青春”动画类三等奖<br>普通话二级乙等</p></details><details><summary>自我评价</summary><p>精通三维建模流程，能从需求分析到交付独立完成场景与道具制作。熟悉动画和 VR项目的协作规范，可跨软件整合素材并配合上下游团队推进制作。持续关注行业新技术与设计趋势，结合项目复盘优化制作效率和画面质量。</p></details></div></section><section id="contact"><video muted loop playsinline preload="none" poster="ending.jpg" src="ending.mp4"></video><div><small>CONTACT　 /　 SHANGHAI</small><h2>期待与你合作</h2><a href="tel:13362043076">133 6204 3076 ↗</a><a href="mailto:1437005474@qq.com">1437005474@qq.com ↗</a></div><button id="endPause">Ⅱ　暂停预览</button></section></main>
 <footer class="foot">© 2026 ZENG HAORAN · SHANGHAI<a href="#top">返回顶部 ↑</a></footer>
-<dialog aria-labelledby="title"><div class="row"><strong id="title"></strong><button aria-label="关闭" id="close">×</button></div><video controls playsinline></video><button id="framing" hidden>查看原画幅（含字幕）</button><p id="desc"></p></dialog>
+<dialog aria-labelledby="title"><div class="row"><strong id="title"></strong><button aria-label="关闭" id="close">×</button></div><video controls playsinline preload="none"></video><div class="tools18"><label>画质 <select id="quality"><option value="auto">自动</option><option value="hd">高清</option><option value="low">省流</option></select></label><span id="buffer" role="status"></span></div><button id="framing" hidden>查看原画幅（含字幕）</button><p id="desc"></p></dialog>
 <script>
-const cover=id=>id===6?'wind17.jpg':id===8?'show17.jpg':id===8?'cover8.jpg':id===0?'gold-hd.jpg':'hd'+id+'.jpg'
+const cover=id=>id===6?'wind17.jpg':id===8?'show17.jpg':id===0?'gold-hd.jpg':'hd'+id+'.jpg'
 const clip=id=>id===0?'gold.mp4':'clean'+id+'.mp4'
 const models=['2.6 Flash','Seedance 2.0','MAGI 2','可灵 4.5','HappWan','Seedance 2.5','可灵 4.5','Seedance 2.5']
 models[8]='多模型综合'
@@ -38,20 +41,46 @@ const films=[
 [1,'鹬蚌相争','动画','成语故事','01:15','水边的贝壳、岸边的鹬，还有一位路过的渔夫。用三维动画重述经典寓言。']]
 const reel=null // 换为 'showreel.mp4' 后首屏主按钮播放混剪
 const $=s=>document.querySelector(s), dlg=$('dialog'), video=$('dialog video')
+const quality=$('#quality'),buffer=$('#buffer')
+let stall18,film18,mode18,serial18=0
+function load18(mode,at=0,play=true){
+ clearTimeout(stall18)
+ const serial=++serial18,id=film18
+ mode18=mode
+ const file=mode==='low'?(id===8?'lite18.mp4':id+'.mp4'):mode==='hd'||id===2||id===4?'film17-'+id+'.mp4':'play18-'+id+'.mp4'
+ buffer.textContent='正在缓冲…'
+ video.onloadedmetadata=()=>{if(serial===serial18&&at>0)video.currentTime=Math.min(at,video.duration-.1)}
+ video.onplaying=()=>{clearTimeout(stall18);buffer.textContent=(mode18==='low'?'省流 · ':'')+video.videoWidth+' × '+video.videoHeight}
+ video.onwaiting=()=>{
+  clearTimeout(stall18);buffer.textContent='正在缓冲…'
+  if(quality.value==='auto'&&mode!='low')stall18=setTimeout(()=>{
+   if(dlg.open&&serial===serial18&&!video.paused&&video.readyState<3&&video.currentTime>0)load18('low',video.currentTime)
+  },3200)
+ }
+ video.onerror=()=>{if(!dlg.open||serial!==serial18)return
+ if(mode!=='low')load18('low',video.currentTime)
+ 
+ else buffer.textContent='加载失败，请重新选择画质'}
+ video.src=file+(at>0?'#t='+at.toFixed(2):'')
+ video.oncanplay=null; if(play)video.play().catch(()=>{})
+ else video.oncanplay=()=>{video.oncanplay=null;buffer.textContent=(mode18==='low'?'省流 · ':'')+video.videoWidth+' × '+video.videoHeight}
+}
+quality.onchange=()=>load18(quality.value,video.currentTime,!video.paused)
 function openFilm([id,name,,type,,desc],src){
  $('#title').textContent=name+'  /  '+type+(src||id===8?'':'　·　视频模型 '+models[id]);$('#desc').textContent=desc
- video.classList.toggle('wide',false);video.src=src||'film17-'+id+'.mp4';video.onerror=()=>{if(video.src.includes('film17-')){video.src=id+'.mp4';video.play().catch(()=>{})}};$('#framing').hidden=!!src||id===3||id===6||id===8;$('#framing').textContent='隐藏底部字幕区';dlg.showModal();video.play().catch(()=>{})
+ film18=id;quality.value='auto';quality.querySelector('[value=hd]').disabled=id===2||id===4
+ video.classList.remove('wide');$('#framing').hidden=!!src||id===3||id===6||id===8;$('#framing').textContent='隐藏底部字幕区';dlg.showModal();document.querySelectorAll('video:not(dialog video)').forEach(v=>runPreview(v,false));load18('auto')
 }
 $('#framing').onclick=()=>$('#framing').textContent=video.classList.toggle('wide')?'查看原画幅（含字幕）':'隐藏底部字幕区'
 $('#close').onclick=()=>dlg.close()
 dlg.onclick=e=>{if(e.target===dlg)dlg.close()}
-dlg.onclose=()=>{video.pause();video.removeAttribute('src');video.load()}
+dlg.onclose=()=>{++serial18;clearTimeout(stall18);video.onerror=video.onwaiting=video.oncanplay=video.onplaying=video.onloadedmetadata=null;video.pause();video.removeAttribute('src');video.load()}
 for(let label of ['全部','混剪','预告片','剧情短片','动画','音乐影像','广告']){
  let b=document.createElement('button');b.textContent=label;$('.filters').append(b)
  b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)})
  $('.grid').replaceChildren()
  films.forEach((f,i)=>{let [id,name,cat,type,t]=f;if(label!=='全部'&&label!==cat)return
- let card=document.createElement('button');card.className='card';card.dataset.look=id;card.innerHTML='<div class="pic"><img alt="" src="'+cover(id)+'"><span class="time">'+t+'</span></div><strong>'+name+'</strong><small>0'+(i+1)+'　/　'+cat+' · '+type+'　/　'+models[id]+'</small>';card.onclick=()=>openFilm(f);$('.grid').append(card)})}
+ let card=document.createElement('button');card.className='card';card.dataset.look=id;card.innerHTML='<div class="pic"><img loading="lazy" decoding="async" alt="" src="'+cover(id)+'"><span class="time">'+t+'</span></div><strong>'+name+'</strong><small>0'+(i+1)+'　/　'+cat+' · '+type+'　/　'+models[id]+'</small>';card.onclick=()=>openFilm(f);$('.grid').append(card)})}
 }
 $('.filters button').click()
 </script><link rel="stylesheet" href="cinema.css"><link rel="stylesheet" href="scroll.css"><style>#opening{height:100svh;min-height:540px;position:relative;isolation:isolate;display:flex;align-items:flex-end;padding:0 var(--p) clamp(116px,17vh,208px)}
@@ -85,26 +114,18 @@ items.forEach((f,i)=>{
 })
 function runPreview(v,on){
  if(!on){
-  v._wanted=false;clearTimeout(v._watch);v.autoplay=false;v.pause()
-  v._alt?.remove();v._alt=null;v.style.opacity=''
+  if(!v._wanted&&v.paused&&!dlg.open)return
+  v._wanted=false;v.pause()
+  if(v.dataset.clip&&v.getAttribute('src')&&(dlg.open||v.readyState<3||v.networkState===2)){v.removeAttribute('src');v.load()}
   return
  }
- if(v._wanted&&(v._alt||!v.paused||v._starting))return
- v._wanted=true;v._starting=true
- v.muted=true;v.defaultMuted=true;v.playsInline=true;v.autoplay=true
- const clear=()=>{clearTimeout(v._watch);v._alt?.remove();v._alt=null;v.style.opacity=''}
- const backup=()=>{
-  if(!v._wanted||!v.isConnected||v._alt||!v.paused&&v.readyState>=3)return
-  const img=new Image();v._alt=img;img.alt='';img.className='preview-alt'
-  img.onload=()=>{if(v._alt===img&&v._wanted){v.before(img);v.style.opacity='0'}}
-  img.src=/17p?\.mp4$/.test(v.src)?v.poster:v.src.replace(/\.mp4$/,'.webp')
- }
- v.addEventListener('playing',clear,{once:true})
- clearTimeout(v._watch);v._watch=setTimeout(backup,1600)
- v.play().catch(backup).finally(()=>v._starting=false)
+ if(v._wanted&&!v.paused)return
+ v._wanted=true;v.muted=true;v.defaultMuted=true;v.playsInline=true
+ if(v.dataset.clip&&!v.getAttribute('src'))v.src=v.dataset.clip
+ v.play().catch(()=>{})
 }
 function sync(){
- let playing=!paused&&!dlg.open&&hero.getBoundingClientRect().top<innerHeight&&hero.getBoundingClientRect().bottom>0&&!document.hidden
+ let playing=!paused&&!dlg.open&&hero.getBoundingClientRect().top<=innerHeight*.5&&hero.getBoundingClientRect().bottom>innerHeight*.38&&!document.hidden
  runPreview(motion,playing)
  $('#pause').textContent=paused?'▷':'Ⅱ'
  $('#pause').ariaLabel=paused?'播放预览':'暂停预览'
@@ -121,26 +142,25 @@ marks[8]='M3 4H61V28H3Z M3 10H61 M3 22H61 M28 13L38 16L28 19Z'
 marks[7]='M32 23L21 8L2 3L12 18L24 19L32 29L40 19L52 18L62 3L43 8Z M28 5L32 12L36 5'
 function progress(){
  if(motion.duration)hero.style.setProperty('--played',motion.currentTime/motion.duration)
- if(!motion.paused)raf=requestAnimationFrame(progress)
+ 
 }
 let raf
 function select(i){
  const old=motion
- if(old.getAttribute('src')){
+ if(old.dataset.clip){
   runPreview(old,false);old.pause();old.id='';old.className='outgoing'
   motion=document.createElement('video');motion.id='motion';motion.playsInline=true;motion.loop=true;motion.muted=true
   old.before(motion)
-  if(reduced)old.remove()
-  else old.animate([{opacity:1,transform:'scale(1)'},{opacity:0,transform:'scale(1.085)',filter:'blur(8px)'}],{duration:630,easing:'ease-out',fill:'forwards'}).onfinish=()=>old.remove()
+  old.remove()
  }
- cancelAnimationFrame(raf);motion.onplaying=progress;hero.style.setProperty('--played',0)
+ cancelAnimationFrame(raf);motion.ontimeupdate=progress;hero.style.setProperty('--played',0)
 
  n=(i+items.length)%items.length
  let [id,title,cat,type,time]=items[n]
  hero.dataset.look=id
  $('.meta').innerHTML='<svg width="54" height="28" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="'+marks[id]+'"/></svg>'
- motion.poster=cover(id)
- if(id===6||id===8)swap17(motion,id);else motion.src=clip(id)
+ motion.preload='none';motion.poster=cover(id)
+ if(id===6||id===8)swap17(motion,id);else motion.dataset.clip=clip(id)
  motion.muted=true
  $('.hero h1').textContent=title; $('.hero h1').classList.toggle('japanese',id===6)
  $('.meta').append(type+'　/　'+time+(id===8?'　·　曾浩然':'　·　视频模型 '+models[id]))
@@ -159,7 +179,7 @@ dlg.addEventListener('close',sync)
 document.addEventListener('visibilitychange',sync)
 new IntersectionObserver(sync,{threshold:[0,.01,.25,.6]}).observe(hero)
 select(0)
-tall17.addEventListener('change',()=>{swap17(openingVideo,8);if([6,8].includes(items[n][0]))swap17(motion,items[n][0]);syncIntro();sync()})
+tall17.addEventListener('change',()=>{for(const v of [openingVideo,motion]){v.pause();v.removeAttribute('src');v.load();v._wanted=false}swap17(openingVideo,8);if([6,8].includes(items[n][0]))swap17(motion,items[n][0]);syncIntro();sync()})
 const toggle=document.createElement('button')
 toggle.textContent='切换双列'
 toggle.onclick=()=>toggle.textContent=$('.grid').classList.toggle('pair')?'切换单列':'切换双列'
@@ -170,7 +190,7 @@ $('.grid').addEventListener('click',sync)
 const openingVideo=$('#bloom'),previewButton=$('#toggle')
 let stopped=reduced
 function syncIntro(){
- runPreview(openingVideo,!stopped&&!dlg.open&&!document.hidden&&openingVideo.getBoundingClientRect().bottom>0)
+ runPreview(openingVideo,!stopped&&!dlg.open&&!document.hidden&&openingVideo.getBoundingClientRect().bottom>innerHeight*.5)
  previewButton.textContent=stopped?'▷　播放预览':'Ⅱ　暂停预览'
 }
 previewButton.onclick=()=>{stopped=!stopped;syncIntro()}
@@ -242,6 +262,38 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 #top nav{font-size:12px;gap:12px}
 #top{padding-top:max(20px,env(safe-area-inset-top))}
 dialog[open]{width:96vw;max-width:96vw}dialog video:not(.wide){object-fit:contain;height:auto;max-height:65svh;width:100%}
+}
+</style><style>
+.tools18{display:flex;align-items:center;justify-content:space-between;color:#ddd;font-size:13px;margin-top:10px}
+.tools18 select{font:inherit;color:#fff;background:#272728;border:1px solid #555;border-radius:5px;padding:7px 12px}
+#buffer{font:12px monospace}
+dialog video:not(.wide){object-fit:contain!important;background:#000}
+#opening #bloom,#showcase #motion{transform:none!important;filter:none!important}
+@media(orientation:portrait){
+#opening,#showcase{background:radial-gradient(ellipse at 25% 20%,#251f1a,transparent 60%),#09090a!important;isolation:isolate;min-height:630px;height:max(100svh,630px)}
+#opening:before,#showcase:before,#showcase:after,#opening:after{display:none!important}
+#opening #bloom,#showcase #motion{position:absolute!important;inset:0!important;margin:auto!important;object-fit:contain!important;object-position:50% 50%!important;width:100%!important;height:100%!important;max-height:100%!important;z-index:-1!important;background:transparent!important}
+#opening #bloom{bottom:16%!important}
+#showcase #motion{bottom:29%!important}
+#opening>section{position:absolute;top:calc(42% + 28.5vw + 3.5svh);left:5%;right:5%;margin:0;padding:0}
+#opening h1{margin:1.3svh 0 2svh;font-size:clamp(30px,9vw,52px)}
+#opening .introChoices{gap:36px}
+#showcase .portfolio-heading{top:8%!important;left:5%}
+#showcase .copy{top:calc(35.5% + 28.5vw + 3.5svh);bottom:auto;left:5%}
+#showcase .copy h1,#showcase .copy h1.japanese{margin:1.2svh 0 2svh;font-size:min(8.3vw,5svh);line-height:1.28}
+#showcase .strip{bottom:11%;height:6svh}
+#showcase .strip button{height:100%}
+#showcase .bottom{height:8svh}
+#works .card .pic{aspect-ratio:16/9!important;background:#090909}
+#works .pic img{object-fit:contain!important;transform:none!important}
+#contact video{object-fit:contain!important;transform:none!important}
+}
+@media(orientation:portrait) and (min-aspect-ratio: 3/5){
+#opening,#showcase{height:max(100svh,135vw,720px)}
+#opening>section,#showcase .copy{margin-top:0}
+#opening #bloom,#showcase #motion{width:min(100%,92svh)!important}
+#opening>section{top:calc(42% + min(28.5vw,26svh) + 2svh)}
+#showcase .copy{top:calc(35.5% + min(28.5vw,26svh) + 2svh)}
 }
 </style></html>
 
