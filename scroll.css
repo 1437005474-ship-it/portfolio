@@ -1,0 +1,13 @@
+.identity em{font:11px Georgia;letter-spacing:2px;margin-left:15px}.identity div>a{display:flex;align-items:baseline;border-bottom:1px solid #fff7;padding-bottom:10px}.identity .reach{display:flex;align-items:center;justify-content:space-between;gap:16px}.reach button{display:grid;place-items:center;width:28px;height:26px;opacity:.85}.reach button:hover{opacity:1;color:#ffe1b5}.identity img{box-shadow:0 10px 35px #0e0d0b38}output:not(:empty){position:fixed;z-index:4;top:22%;left:5vw;background:#15130fed;color:white;padding:12px 24px;font-size:14px}h1[lang] span{display:inline-block}
+[data-look="0"]{--ink:#ffe5bd;--face:Georgia,serif;--space:.1em}
+[data-look="1"]{--ink:#ffcf86;--face:STHupo,YouYuan,sans-serif;--space:.045em}
+[data-look="2"]{--ink:#d5eceb;--face:STXingkai,KaiTi,serif;--space:.02em}
+[data-look="3"]{--ink:#92f0ff;--face:Impact,SimHei,sans-serif;--space:-.04em}
+[data-look="4"]{--ink:#f6c46b;--face:STXinwei,SimSun,serif;--space:.22em}
+[data-look="5"]{--ink:#ff988c;--face:Impact,'Arial Black',sans-serif;--space:.015em}
+[data-look="6"]{--ink:#ffe7bc;--face:'Yu Mincho',SimSun,serif;--space:.07em}
+.hero .meta{display:flex;gap:15px;align-items:center}.meta svg{color:var(--ink)}#film i{border-color:var(--ink);color:var(--ink)}#film:hover i{background:var(--ink);color:black}
+.hero .strip button{position:relative}.strip [aria-pressed=true]:after{content:'';position:absolute;left:0;right:0;bottom:-8px;height:2px;background:var(--ink);transform-origin:left;transform:scaleX(var(--played,0))}
+.outgoing{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;max-height:none;z-index:-2;pointer-events:none}
+@media(max-width:850px){.hero .copy{max-width:92vw}.identity em{margin-left:9px;font-size:9px;letter-spacing:1px}.identity .reach{gap:4px}.identity div>a{padding-bottom:5px}.identity div{gap:2px}.hero .meta{gap:7px}.meta svg{width:36px}}
+@media(max-width:380px){.identity em{letter-spacing:0}.identity .reach{font-size:13px}.identity img{width:58px;height:80px}.identity{gap:7px}.meta svg{display:none}}
